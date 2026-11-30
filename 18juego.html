@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucía Alonso · La aventura</title>
+<style>
+:root{--night:#17243a;--blue:#263a58;--cream:#fff5df;--pink:#efb6bd;--gold:#e8c77d}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 20%,#3b5272 0,#202f49 42%,#131e32 100%);color:var(--cream);font-family:Georgia,serif}
+.game-shell{width:min(900px,100%);text-align:center}
+.game-screen{position:relative;overflow:hidden;min-height:500px;display:grid;place-items:center;padding:36px 22px;border:5px solid #d5bd8b;border-radius:12px;background:linear-gradient(180deg,#9dc5c1 0 44%,#7d9d83 44% 100%);box-shadow:0 25px 80px #050b18aa,inset 0 0 0 5px #f7e8c4}
+.pixel-sun{position:absolute;top:54px;right:13%;width:62px;height:62px;background:#ffe4a0;box-shadow:0 0 0 9px #ffe4a044,0 0 35px #fff0bd}
+.pixel-cloud{position:absolute;top:85px;left:13%;font:42px monospace;color:#fff4dc;text-shadow:4px 4px #fff4dc}
+.pixel-hill{position:absolute;bottom:0;left:-5%;width:110%;height:35%;background:repeating-linear-gradient(90deg,#729574 0 38px,#789b78 38px 76px);clip-path:polygon(0 25%,20% 5%,39% 25%,59% 0,78% 20%,100% 4%,100% 100%,0 100%)}
+.content{position:relative;z-index:2;max-width:560px;padding:34px 26px;background:#1e3048e8;border:3px solid #e8c77d;box-shadow:8px 8px 0 #17243a;border-radius:5px}
+.kicker{font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#f0d99e}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:14px 0;color:#fff5df;text-shadow:3px 3px #8d5260}
+p{font-size:17px;line-height:1.7;color:#f7e9d5}
+.pixel-button{display:inline-block;margin-top:12px;padding:14px 22px;background:#a8425d;border:2px solid #f1d79c;color:white;text-decoration:none;font:700 12px Arial,sans-serif;letter-spacing:.13em;box-shadow:4px 4px 0 #101b2c}
+.pixel-button:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 #101b2c}
+.note{font:11px Arial,sans-serif;color:#f4dfbb;margin-top:18px}
+@media(max-width:600px){.game-screen{min-height:440px;padding:18px}.content{padding:25px 18px}.pixel-sun{right:9%;top:40px}.pixel-cloud{left:7%;top:70px}}
+</style>
+</head>
+<body>
+<main class="game-shell">
+ <section class="game-screen" aria-label="Pantalla provisional del videojuego">
+  <div class="pixel-sun"></div><div class="pixel-cloud">☁</div><div class="pixel-hill"></div>
+  <div class="content">
+   <div class="kicker">Una pequeña aventura para dos</div>
+   <h1>Lucía Alonso<br>· El videojuego ·</h1>
+   <p>Esta aventura todavía se está preparando…<br>Muy pronto podrás recorrer un pequeño mundo creado especialmente para ti. 💗</p>
+   <a class="pixel-button" href="./index.html#calendario">VOLVER AL CALENDARIO</a>
+   <div class="note">Próximamente · Una historia hecha con mucho cariño</div>
+  </div>
+ </section>
+</main>
+</body>
+</html>
